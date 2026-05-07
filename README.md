@@ -26,3 +26,20 @@ This project helped me practice low-level C programming, memory management, mult
 
 ```bash
 make
+```
+
+## How to Run
+
+```bash
+./project2 input.txt 4 output.txt
+```
+
+## Example Output
+
+```bash
+cat out.txt
+```
+
+## Notes
+
+The compiled executable is not included in this repository. Run `make` to build the project locally.
